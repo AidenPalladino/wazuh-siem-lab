@@ -1,4 +1,4 @@
-# Wazuh SIEM Home Lab — Detecting an SSH Brute-Force
+# Wazuh SIEM Home Lab: Detecting an SSH Brute-Force
 
 | | |
 |---|---|
@@ -110,4 +110,4 @@ Each failure comes in as a low-level alert. Once enough of them stack up from on
 - The attack targeted `127.0.0.1` with a fake username and throwaway passwords. No real system or account was involved.
 - The `192.168.56.x` addresses are private VirtualBox IPs that only exist on my host.
 
-This lab goes with my [SSH Brute-Force Detector](https://github.com/AidenPalladino/ssh-bruteforce-detector) project. Same attack, caught here by a full SIEM instead of a standalone script.
+This lab goes with my [SSH Brute-Force Detector](https://github.com/AidenPalladino/detection-labs/tree/main/SSH-Bruteforce-Detector) project. Same attack, caught here by a full SIEM instead of a standalone script.
